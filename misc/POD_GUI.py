@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Aug 10 11:18:38 2023
-
-@author: JChakkungalthodikay
-"""
 import numpy as np
 import joblib
 import pyvista as pv
