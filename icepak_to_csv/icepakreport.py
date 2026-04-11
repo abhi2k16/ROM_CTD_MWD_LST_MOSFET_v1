@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Sep 14 13:27:05 2023
-
-@author: JChakkungalthodikay
-"""
 #%% import numpy as np
 import pandas as pd
 # import itertools
