@@ -1,10 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Wed Sep 27 16:33:53 2023
-
-@author: JChakkungalthodikay
-"""
-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
