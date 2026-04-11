@@ -1,11 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Aug  8 18:15:22 2023
-
-@author: JChakkungalthodikay
-"""
-
-# # from ansys.dpf import post
+# from ansys.dpf import post
 # import ansys.dpf.core as dpf
 
 # simpath = 'D:\\Work\\2023\\Q3\\Thermal ROM\\icepak_project\\results\\AlChassisCoverPotting_LHS\\'
