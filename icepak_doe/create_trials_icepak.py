@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Aug  3 15:10:45 2023
-
-@author: JChakkungalthodikay
-"""
-
 import pandas as pd
 
 samples = pd.read_csv('LHS_samples.csv')
