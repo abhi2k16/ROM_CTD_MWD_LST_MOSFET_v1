@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Fri Jul 14 17:13:53 2023
-
-@author: JChakkungalthodikay
-"""
 #%%
 import numpy as np
 from scipy.stats import qmc
